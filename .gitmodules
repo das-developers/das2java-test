@@ -1,0 +1,3 @@
+[submodule "das2java"]
+	path = das2java
+	url = https://github.com/das-developers/das2java.git

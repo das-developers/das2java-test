@@ -1,0 +1,13 @@
+/tmp
+/c*notes
+
+# NetBeans: build products and per-user IDE state
+/build/
+/dist/
+/nbproject/private/
+
+# JVM crash dumps land in the working directory of whatever was running
+hs_err_pid*.log
+
+# Claude Code per-user session state
+/.claude/
