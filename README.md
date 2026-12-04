@@ -15,7 +15,8 @@ what a legal das3 stream contains is the set of schema files in
 |--------------|---------------------------------------------------------|
 | `das2java/`  | The library, as a git submodule                         |
 | `test/`      | JUnit 4 tests                                           |
-| `src/`       | Harness programs (none yet)                             |
+| `examples/`  | Reference streams copied from das2C, see its README     |
+| `src/`       | Harness programs                                        |
 | `nbproject/` | NetBeans Ant project that ties the above together       |
 
 ## Getting the code
@@ -37,3 +38,13 @@ This is a NetBeans Ant project, as are the five projects inside `das2java`.
 2. *File > Open Project* and pick the top directory of this repository.
 3. *Build* (F11) builds the five das2java jars and then the harness.
 4. *Test Project* (Alt-F6) runs everything under `test/`.
+
+## Checking what das2java can read
+
+After a build, `ReadCheck` reports whether das2java reads each stream it is
+given, one line per file:
+
+```bash
+java -jar dist/das2java-test.jar examples/*.d2s examples/*.d2t
+java -jar dist/das2java-test.jar -h
+```

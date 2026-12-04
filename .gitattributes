@@ -1,0 +1,11 @@
+# Git does not convert line endings in this repository, on any platform, no
+# matter what a user's core.autocrlf is set to.  Same policy as das2C.
+#
+# The example streams break if a single byte changes: das text streams
+# (*.d3t, *.d2t) carry header byte counts such as |Sx||1153|, so a CR added
+# to each line invalidates the stream, and the gold files (*.info, *.csv)
+# are compared byte for byte.
+#
+# -text only turns off conversion; git still treats files as text for diff
+# and merge.
+* -text
